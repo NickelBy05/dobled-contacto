@@ -40,6 +40,14 @@
       z-index: -2;
     }
 
+    /* Ajuste del fondo para teléfonos */
+    @media (max-width: 600px) {
+      body::before {
+        background-size: auto 100%;
+        background-position: center;
+      }
+    }
+
     /* Oscurecimiento del fondo */
     body::after {
       content: "";
@@ -55,7 +63,7 @@
       text-align: center;
     }
 
-    /* Logo original */
+    /* Logo */
     .logo {
       width: 100%;
       max-width: 260px;
@@ -64,10 +72,12 @@
       margin-bottom: 35px;
     }
 
+    /* Separador */
     .divider {
-      height: 1px;
-      background: #383838;
+      height: 3px;
+      background: #19BDEB;
       margin-bottom: 35px;
+      border-radius: 3px;
     }
 
     h1 {
@@ -76,6 +86,7 @@
       margin-bottom: 30px;
     }
 
+    /* Botones */
     .button {
       display: flex;
       align-items: center;
@@ -112,6 +123,7 @@
       fill: currentColor;
     }
 
+    /* Footer */
     footer {
       margin-top: 45px;
       color: #aaa;
@@ -120,8 +132,13 @@
     }
 
     @media (max-width: 380px) {
-      .logo { max-width: 220px; }
-      h1 { font-size: 20px; }
+      .logo {
+        max-width: 220px;
+      }
+
+      h1 {
+        font-size: 20px;
+      }
     }
   </style>
 </head>
@@ -129,6 +146,7 @@
 <body>
   <main class="container">
 
+    <!-- LOGO DOBLED -->
     <img
       src="imagenes/LOGO.png"
       alt="DOBLED"
@@ -139,6 +157,7 @@
 
     <h1>SEPARA TU PEDIDO</h1>
 
+    <!-- INSTAGRAM -->
     <a class="button instagram"
        href="https://www.instagram.com/___dobled___/"
        target="_blank"
@@ -151,6 +170,7 @@
       INSTAGRAM
     </a>
 
+    <!-- WHATSAPP -->
     <a class="button whatsapp"
        href="https://wa.me/528128759241?text=Hola%2C%20quiero%20separar%20una%20camisa."
        target="_blank"
