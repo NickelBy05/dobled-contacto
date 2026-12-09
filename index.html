@@ -27,7 +27,7 @@
       overflow-x: hidden;
     }
 
-    /* Imagen de fondo */
+    /* Fondo para PC y tabletas */
     body::before {
       content: "";
       position: fixed;
@@ -40,13 +40,13 @@
       z-index: -2;
     }
 
-    /* Ajuste para teléfonos: fotografía completa */
+    /* Fondo vertical para teléfonos */
     @media (max-width: 600px) {
       body::before {
-        background-size: contain;
-        background-position: center center;
+        background-image: url("imagenes/Foto2.jpeg");
+        background-position: center;
+        background-size: cover;
         background-repeat: no-repeat;
-        background-color: #101010;
       }
     }
 
