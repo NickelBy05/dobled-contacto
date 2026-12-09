@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -22,6 +23,30 @@
       justify-content: center;
       align-items: center;
       padding: 24px;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    /* Imagen de fondo */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: -8px;
+      background-image: url("imagenes/Foto.jpeg");
+      background-position: center;
+      background-size: cover;
+      background-repeat: no-repeat;
+      filter: blur(3px);
+      z-index: -2;
+    }
+
+    /* Oscurecimiento del fondo */
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.62);
+      z-index: -1;
     }
 
     .container {
@@ -30,10 +55,12 @@
       text-align: center;
     }
 
+    /* Logo original */
     .logo {
-      font-size: 48px;
-      font-weight: 900;
-      letter-spacing: 3px;
+      width: 100%;
+      max-width: 260px;
+      height: auto;
+      object-fit: contain;
       margin-bottom: 35px;
     }
 
@@ -87,13 +114,13 @@
 
     footer {
       margin-top: 45px;
-      color: #777;
+      color: #aaa;
       font-size: 11px;
       letter-spacing: 2px;
     }
 
     @media (max-width: 380px) {
-      .logo { font-size: 40px; }
+      .logo { max-width: 220px; }
       h1 { font-size: 20px; }
     }
   </style>
@@ -102,14 +129,18 @@
 <body>
   <main class="container">
 
-    <div class="logo">DOBLED</div>
+    <img
+      src="imagenes/LOGO.png"
+      alt="DOBLED"
+      class="logo"
+    >
 
     <div class="divider"></div>
 
     <h1>SEPARA TU PEDIDO</h1>
 
     <a class="button instagram"
-       href="https://ig.me/m/___dobled___"
+       href="https://www.instagram.com/___dobled___/"
        target="_blank"
        rel="noopener noreferrer">
 
@@ -121,7 +152,7 @@
     </a>
 
     <a class="button whatsapp"
-       href="https://wa.me/528128759241"
+       href="https://wa.me/528128759241?text=Hola%2C%20quiero%20separar%20una%20camisa."
        target="_blank"
        rel="noopener noreferrer">
 
